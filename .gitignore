@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+report.html
+report.json
+impact*
+!twoface/impact.py
+my-run.txt
+my-results/

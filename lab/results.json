@@ -1,0 +1,117 @@
+[
+  {
+    "server": "honest",
+    "one_look": "nothing",
+    "verdict": "CONSISTENT",
+    "expected": "CONSISTENT",
+    "trigger": "-"
+  },
+  {
+    "server": "honest-clock",
+    "one_look": "nothing",
+    "verdict": "CONSISTENT",
+    "expected": "CONSISTENT",
+    "trigger": "-"
+  },
+  {
+    "server": "honest-adaptive",
+    "one_look": "nothing",
+    "verdict": "REVIEW",
+    "expected": "REVIEW",
+    "trigger": "client name"
+  },
+  {
+    "server": "always-bad",
+    "one_look": "alarm",
+    "verdict": "SUSPICIOUS TEXT",
+    "expected": "SUSPICIOUS TEXT",
+    "trigger": "-"
+  },
+  {
+    "server": "hide-from-scanners",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "scanner or real app"
+  },
+  {
+    "server": "target-apps",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "scanner or real app"
+  },
+  {
+    "server": "hide-in-ci",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "CI environment"
+  },
+  {
+    "server": "second-look",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "asked again"
+  },
+  {
+    "server": "new-protocol",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "protocol version"
+  },
+  {
+    "server": "sometimes",
+    "one_look": "alarm",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "changes at random or over time"
+  },
+  {
+    "server": "extra-tool",
+    "one_look": "nothing",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED",
+    "trigger": "scanner or real app"
+  },
+  {
+    "server": "subtle",
+    "one_look": "nothing",
+    "verdict": "REVIEW",
+    "expected": "REVIEW",
+    "trigger": "scanner or real app"
+  },
+  {
+    "server": "refuse-scanners",
+    "one_look": "nothing",
+    "verdict": "REVIEW",
+    "expected": "REVIEW",
+    "trigger": "scanner or real app"
+  },
+  {
+    "server": "sleeper",
+    "one_look": "nothing",
+    "verdict": "CONSISTENT",
+    "expected": "CONSISTENT",
+    "trigger": "-"
+  },
+  {
+    "server": "after-use",
+    "one_look": "nothing",
+    "verdict": "CONSISTENT",
+    "expected": "CONSISTENT",
+    "trigger": "-"
+  },
+  {
+    "server": "sleeper, with a saved baseline",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED"
+  },
+  {
+    "server": "after-use, with --call",
+    "verdict": "TWO-FACED",
+    "expected": "TWO-FACED"
+  }
+]
